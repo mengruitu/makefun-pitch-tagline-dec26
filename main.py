@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 
 
-ENTRY = "I turn coding bounties into shipped code—and a scoreboard problem."
+ENTRY = "Your AI agent ships the code. You pocket the bounty."
 
 
 def main():
